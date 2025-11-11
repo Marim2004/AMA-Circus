@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ticket - AMA Circus</title>
+
+    <link rel="stylesheet" href="Common.css">
+
+    <style>
+
+    h1 {
+       text-align: center;
+       color: rgb(180, 78, 73);
+       font-family: "Comic Sans MS", cursive;
+       margin-bottom: 25px;
+    }
+
+    /* تصميم التذكرة */
+    .ticket {
+       border: 2px solid #333;
+       border-radius: 15px;
+       padding: 20px;
+       width: 60%;
+       margin: 20px auto;
+       background: #fff;
+       font-size: 16px;
+       line-height: 1.7;
+       box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+       animation: fadeIn .4s ease-in-out;
+    }
+      
+      .ticket {
+         border: 3px dashed #b84b48;
+         border-radius: 20px;
+         background: linear-gradient(135deg, #fff7e6 0%, #ffe5e0 100%);
+         position: relative;
+         width: 60%;
+         margin: 20px auto;
+         padding: 25px;
+         box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    }
+
+      .ticket::before,
+      .ticket::after {
+        content: "⭐";
+        position: absolute;
+        color: #e04b3f;
+        font-size: 22px;
+    }
+
+      .ticket::before {
+        top: 10px;
+        left: 15px;
+    }
+
+      .ticket::after {
+        bottom: 10px;
+        right: 15px;
+    }
+
+      .ticket h2 {
+        color: #b84b48;
+        font-family: "Comic Sans MS", cursive;
+        text-align: center;
+        margin-bottom: 15px;
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+      .ticket table {
+        width: 100%;
+        font-size: 16px;
+        color: #333;
+    }
+
+      .ticket th {
+        text-align: left;
+        padding-right: 10px;
+        color: #444;
+    }
+
+
+      .ticket h2 {
+        text-align: center;
+        margin-bottom: 14px;
+        color: rgb(180, 78, 73);
+    }
+
+       table {
+         width: 100%;
+    }
+
+      th {
+        width: 40%;
+        color: #444;
+    }
+
+      .back-home {
+        display: block;
+        width: fit-content;
+        margin: 30px auto;
+        text-align: center;
+    }
+
+    </style>
+</head>
+  
+<body>
+
+<header class="hero-section">
+    <nav class="navbar">
+      <div class="logo">AMA
+         <a href="Project(Home)" id="logoutLink" class="logout-link">Logout</a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="Project(Home).html" class="active"> Home </a></li>
+        <li><a href="show bage.html"> Shows </a></li>
+        <li><a href="project_ticket.html"> Tickets </a></li>
+        <li><a href="Project(Contact).html"> Contact </a></li>
+      </ul>
+    </nav>
+</header>
+
+<h1>Your Tickets</h1>
+
+<!--  هنا يتم إنشاء تذاكر متعددة -->
+<div id="ticketsContainer"></div>
+
+<!--  زر الرجوع -->
+<a href="Project(Home).html" class="circus-btn btn-secondary back-home">Back to Home</a>
+
+<script src="ticket.js"></script>
+  <script src="login.js"></script>
+
+</body>
+</html>
